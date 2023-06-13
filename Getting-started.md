@@ -33,3 +33,12 @@ rosie
           |
           And so on...
 ```
+## Hello world
+Create a new folder, then make a file inside of the folder called "HelloWorld.rose"
+Inside of HelloWorld.rose type
+```
+add io/io
+io.out("hello rosie")
+```
+Now open the folder in terminal and type `Rosie HelloWorld.rose`.
+After the command is done executing run the generated executable file in terminal, you should get this `hello rosie`
