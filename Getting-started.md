@@ -2,7 +2,7 @@
 Getting started in Rosie is easy! Just follow these instructions and you'll be ready to program in Rosie.
 ## Requirements
 To begin using Rosie, you'll need a few things.
-- A c++ compiler (CLang/[GCC](https://gcc.gnu.org/) on MacOS or [GCC](https://gcc.gnu.org/)/[MinGW](https://sourceforge.net/projects/mingw/) on Windows and linux Distros) 
+- A c++ compiler (CLang/[GCC](https://gcc.gnu.org/) on MacOS or [GCC](https://gcc.gnu.org/)/[MinGW](https://sourceforge.net/projects/mingw/) on Windows and Linux Distros) 
 - And if you are planning to build from the source, you will need [Python 3](https://www.python.org/downloads/)
 ## Building
 1. First, make a folder called "rosie" at "C:\Program Files\rosie" on windows or "/usr/bin/rosie" on windows.
@@ -11,7 +11,7 @@ To begin using Rosie, you'll need a few things.
 4. Then open the Debugger folder and type `c++ debug.cxx -o debugger.exe` 
 5. now copy the generated executable to the rosie/bin folder we created earlier.
 6. Now, open the extracted "compiler" folder in terminal.
-7. Next, if you are on windows type `pip install py2exe` and then type `python build.py`. if you are on linux, type `pip install pyinstaller` then type `pyinstaller rosie.py`
+7. Next, if you are on windows type `pip install py2exe` and then type `python build.py`. if you are on Linux, type `pip install pyinstaller` then type `pyinstaller rosie.py`
 8. copy the generated binary and libraries to the "rosie/bin" folder we made earlier.
 9. Then, copy all the files inside the extracted "Packages" folder to the folder that we created called "pckg".
 10. Finally, on windows you need to add the C:/Program Files/rosie/bin/ file to the system path. Or on Linux type `export PATH=/usr/bin/rosie/bin/:$PATH`
